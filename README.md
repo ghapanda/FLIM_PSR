@@ -3,7 +3,7 @@
 Conditional-GAN super-resolution for **Fluorescence Lifetime Imaging Microscopy (FLIM)**.
 The model takes low-resolution (5×) lifetime + intensity ROIs and reconstructs
 high-resolution (1×) targets. Each ROI is a 6-channel stack (lifetime + intensity
-across channels 1, 2, and 4).
+across 3 spectral channels ).
 
 ## Setup
 
@@ -54,19 +54,6 @@ are 256×256).
 conda activate FLIM_PSR
 python test_FLIM_PSR.py
 ```
-
-Key settings live in `init_parameters()` inside `test_FLIM_PSR.py`:
-
-| Setting          | Default                                          | Description                              |
-| ---------------- | ------------------------------------------------ | ---------------------------------------- |
-| `lr_data_dir`    | `Data/5x`                                         | Low-resolution input ROIs                |
-| `hr_data_dir`    | `Data/1x`                                         | High-resolution target ROIs              |
-| `channels`       | `[1, 2, 4]`                                        | FLIM channels used                       |
-| `image_size`     | `256`                                             | Output resolution                        |
-| `num_samples`    | `32`                                              | Number of ROIs to process                |
-| `batch_size`     | `32`                                              | Inference batch size                     |
-| `model_path`     | `model_checkpoints/K=5_GAN/epoch_5060_*.pth`      | Generator checkpoint                     |
-| `save_dir`       | `results/`                                         | Output directory                         |
 
 ## Outputs
 
