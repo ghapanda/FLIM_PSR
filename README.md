@@ -1,4 +1,4 @@
-# FLIM-PSR — Paired Super-Resolution for FLIM Images
+# FLIM-PSR — Pixel Super-Resolved Fluorescence Lifetime Imaging Microscopy
 
 Conditional-GAN super-resolution for **Fluorescence Lifetime Imaging Microscopy (FLIM)**.
 The model takes low-resolution (5×) lifetime + intensity ROIs and reconstructs
