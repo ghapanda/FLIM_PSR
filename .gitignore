@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+
+# Output
+results/
+
+# Model weights — distributed via GitHub Releases (too large for the repo)
+model_checkpoints/**/*.pth
+
+# Excluded data archive (not part of the published subset)
+Data/_excluded_archive/
+
+# Claude Code local session config
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
